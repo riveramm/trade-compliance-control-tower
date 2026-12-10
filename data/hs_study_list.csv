@@ -1,0 +1,36 @@
+hs_code,level,description,example,tip
+84,Chapter,"Machinery and mechanical appliances (boilers, pumps, computers, robots)",Robots and mechanical equipment,Mechanical things usually start in 84; electrical things in 85
+85,Chapter,Electrical machinery and equipment and parts,"Motors, drives, breakers, cable",Most electrification products live here
+90,Chapter,"Optical, measuring, checking and precision instruments","Meters, transmitters, controllers",Measuring or controlling something? Check 90 first
+8501,Heading,Electric motors and generators (not generating sets),AC and DC motors,"Split by AC or DC, then by power output"
+8501.52,Subheading,"AC motors, multi-phase, output over 750 W but not over 75 kW",30 kW industrial motor,"Power output decides .51, .52 or .53"
+8501.53,Subheading,"AC motors, multi-phase, output over 75 kW",Large pump motor,Over 75 kW moves up to .53
+8502,Heading,Electric generating sets and rotary converters,Diesel generator set,"Engine plus generator together is 8502, not 8501"
+8503.00,Subheading,Parts suitable for use solely or principally with 8501 or 8502,Rotors and stators,Parts go here only if they are mainly for 8501/8502 machines
+8504,Heading,"Transformers, static converters and inductors",Transformers and drives,Converters and transformers share this heading
+8504.21,Subheading,"Liquid dielectric transformers, power not over 650 kVA",500 kVA oil-filled transformer,"kVA rating decides .21, .22 or .23"
+8504.22,Subheading,"Liquid dielectric transformers, over 650 kVA but not over 10,000 kVA","2,500 kVA substation transformer",Check the nameplate kVA
+8504.23,Subheading,"Liquid dielectric transformers, over 10,000 kVA",Large power transformer,The biggest units
+8504.40,Subheading,Static converters,"Variable frequency drives, inverters, chargers","A drive converts power with no moving parts, so it is a static converter"
+8507.60,Subheading,Lithium-ion accumulators (batteries),Battery module,Also needs dangerous-goods paperwork
+8535,Heading,"Switching and protecting apparatus, voltage over 1,000 V",Medium-voltage breakers,"Over 1,000 V is 8535"
+8535.21,Subheading,"Automatic circuit breakers, over 1,000 V and under 72.5 kV",24 kV breaker,72.5 kV is the dividing line
+8535.29,Subheading,"Automatic circuit breakers, 72.5 kV and over",High-voltage breaker,Compare with 8535.21
+8536,Heading,"Switching and protecting apparatus, voltage not over 1,000 V",Low-voltage breakers and relays,"1,000 V or less is 8536"
+8536.20,Subheading,"Automatic circuit breakers, not over 1,000 V",Molded-case breaker,Low-voltage twin of 8535.21
+8536.41,Subheading,"Relays, voltage not over 60 V",24 V relay,60 V splits .41 and .49
+8536.49,Subheading,"Relays, over 60 V but not over 1,000 V",230 V relay,Compare with 8536.41
+8536.50,Subheading,"Other switches, not over 1,000 V",Disconnect switch,Switches that are not breakers or relays
+8536.69,Subheading,"Plugs and sockets, not over 1,000 V",Industrial socket,Coaxial connectors are here too; lamp-holders are 8536.61
+8537.10,Subheading,"Boards, panels and consoles for electric control, not over 1,000 V",Control panel,"Over 1,000 V goes to 8537.20"
+8537.20,Subheading,"Boards, panels and consoles for electric control, over 1,000 V",Medium-voltage switchgear,Compare with 8537.10
+8538.90,Subheading,"Parts for 8535, 8536 or 8537 (other than bare boards and cabinets)",Switchboard parts,Bare boards and cabinets are 8538.10
+8541.43,Subheading,Photovoltaic cells assembled in modules or made up into panels,Solar panels,Added in the 2022 HS edition
+8544.42,Subheading,"Insulated conductors, not over 1,000 V, fitted with connectors",Cable with plugs,Connectors fitted is .42; not fitted is .49
+8544.49,Subheading,"Insulated conductors, not over 1,000 V, not fitted with connectors",Bulk cable,Compare with 8544.42
+8479.50,Subheading,"Industrial robots, not elsewhere specified",Robot arm,A robot built for one job (like welding) may go under that machine's heading
+9026.10,Subheading,Instruments for measuring or checking the flow or level of liquids,Flow meter,Liquids and gases are both in 9026
+9026.20,Subheading,Instruments for measuring or checking pressure,Pressure transmitter,Compare with 9026.10
+9028.30,Subheading,Electricity supply or production meters,kWh energy meter for a building,"Meters that record electricity used go here, not 9030"
+9030.33,Subheading,"Instruments measuring voltage, current, resistance or power, without a recording device",Multimeter or power analyzer,Measures electrical quantities; billing electricity meters are 9028.30
+9032.89,Subheading,Other automatic regulating or controlling instruments,Temperature controller,"If it controls something automatically, think 9032"

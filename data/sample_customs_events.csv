@@ -1,0 +1,9 @@
+event_id,time,shipment_id,event,tag
+E8,Nov 7 09:42,SH-1013,CBP hold extended: forced-labor review,Critical
+E7,Nov 7 08:15,SH-1006,CBP exam scheduled,At risk
+E6,Nov 6 16:30,SH-1002,CBP asked for HS code support,Critical
+E5,Nov 6 14:05,SH-1015,Broker flagged value mismatch,At risk
+E4,Nov 6 11:20,SH-1004,Entry released by CBP,Cleared
+E3,Nov 6 09:48,SH-1005,Entry filed (code review overdue),Watch
+E2,Nov 5 17:10,SH-1012,Delivered to warehouse,Done
+E1,Nov 5 13:02,SH-1016,New PO needs an HS code,Watch

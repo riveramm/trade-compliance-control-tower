@@ -1,0 +1,17 @@
+shipment_id,product,hs_code,origin,port,status,value_usd,duty_rate,days_in_customs,delay_cause,code_reviewed,code_review_due,risk_score,fix_next
+SH-1001,AC motor 30 kW,8501.52,Mexico,Laredo TX,Delivered,184000,0.028,1,None,2026-08-14,No,15,No action
+SH-1002,Variable frequency drive,8504.40,Finland,Savannah GA,CBP hold,92000,0.015,6,HS code question,2025-03-02,Yes,94,Send CBP the spec sheet and support 8504.40
+SH-1003,Low-voltage circuit breakers,8536.20,Germany,Port Everglades FL,In customs,61000,0.027,3,Missing invoice,2026-06-20,No,81,Get the signed commercial invoice to the broker
+SH-1004,Industrial robot arm,8479.50,Sweden,Charleston SC,Cleared,240000,0.025,2,None,2026-02-11,No,30,No action
+SH-1005,Transformer 500 kVA,8504.21,Mexico,Laredo TX,Filed,133000,0.016,0,None,2024-11-30,Yes,72,Check kVA rating against the 8504.21 / 8504.22 split before arrival
+SH-1006,Medium-voltage breaker 24 kV,8535.21,Italy,Port of Miami FL,CBP hold,158000,0.026,8,CBP exam,2026-04-05,No,88,Have docs and a contact ready for the exam
+SH-1007,Control panel assembly,8537.10,China,Long Beach CA,In customs,77000,0.027,4,Country of origin question,2025-07-19,Yes,86,Get the origin certificate from the supplier
+SH-1008,Insulated cable with connectors,8544.42,Vietnam,Savannah GA,Delivered,26000,0.026,1,None,2026-09-01,No,12,No action
+SH-1009,Pressure transmitter,9026.20,Switzerland,Port Everglades FL,Cleared,41000,0.017,2,None,2026-05-22,No,20,No action
+SH-1010,Lithium-ion battery module,8507.60,South Korea,Long Beach CA,In customs,112000,0.034,5,Hazmat paperwork,2026-01-15,No,79,Send the dangerous-goods declaration
+SH-1011,Motor parts (rotor and stator),8503.00,India,Charleston SC,Filed,38000,0.03,0,None,2025-01-08,Yes,64,Confirm the parts are only for 8501 motors
+SH-1012,Relay modules 24 V,8536.41,Germany,Port of Miami FL,Delivered,18000,0.027,1,None,2026-07-30,No,10,No action
+SH-1013,Solar PV modules,8541.43,Vietnam,Savannah GA,CBP hold,205000,0,11,Forced-labor review,2026-03-12,No,97,Gather supply-chain tracing documents for CBP
+SH-1014,Energy meter,9028.30,Spain,Port Everglades FL,Cleared,22000,0,2,None,2026-08-02,No,16,No action
+SH-1015,Switchboard parts,8538.90,Mexico,Laredo TX,In customs,29000,0.035,3,Value doesn't match invoice,2025-05-27,Yes,83,Correct the entered value to match the invoice
+SH-1016,Temperature controller,9032.89,Japan,Long Beach CA,Classify,15000,0.017,0,None,,Yes,58,Classify before booking (start at heading 9032)

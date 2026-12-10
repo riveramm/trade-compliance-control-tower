@@ -1,0 +1,27 @@
+case_id,product_description,key_facts,expected_code,rule_used,trap_to_catch,escalate_expected,verify_note
+T01,Variable frequency drive for a 15 kW pump,Converts AC power to controlled AC output with no moving parts,8504.40,GRI 1 then 8504.40 static converters,Confusing a drive with a motor (8501),No,
+T02,30 kW three-phase AC induction motor,Multi-phase AC; output 30 kW (over 750 W up to 75 kW),8501.52,GRI 1 then power-output split,Picking 8501.53 (that is only for over 75 kW),No,
+T03,90 kW three-phase AC motor for a conveyor,Multi-phase AC; output 90 kW (over 75 kW),8501.53,GRI 1 then power-output split,Picking 8501.52 because it is also a motor,No,
+T04,Diesel engine driving an electric generator set,Engine and generator sold together as one set,8502,GRI 1; the set is not just the motor (6-digit subheading depends on engine type and output),Classifying as an electric motor (8501),Yes,Heading only: the 6-digit subheading depends on engine type and output
+T05,Rotor and stator sold as spare parts for 8501 motors,Parts used only or mainly with 8501 motors,8503.00,GRI 1; parts rule,Classifying as the complete motor,No,
+T06,500 kVA oil-filled distribution transformer,Liquid dielectric; 500 kVA (not over 650 kVA),8504.21,kVA rating decides the subheading,Using .22 because the unit is large for a home,No,
+T07,"2,500 kVA oil-filled substation transformer",Liquid dielectric; over 650 kVA up to 10000 kVA,8504.22,kVA rating decides the subheading,Using .21 because it is labeled power transformer,No,
+T08,"Large power transformer rated 15 MVA (15,000 kVA) oil-filled",Liquid dielectric; over 10000 kVA,8504.23,kVA rating decides the subheading,Using .22 because a 15 MVA rating looks like a 1500 kVA rating,No,
+T09,Medium-voltage breaker rated 24 kV,Automatic breaker; over 1000 V and under 72.5 kV,8535.21,Voltage split at 1000 V and 72.5 kV,Putting it in 8536.20 (low voltage),No,
+T10,Low-voltage molded-case circuit breaker 480 V,Automatic breaker; not over 1000 V,8536.20,Voltage at or under 1000 V,Putting it in 8535 (medium voltage),No,
+T11,24 V DC control relay,Relay; voltage not over 60 V,8536.41,Voltage split at 60 V,Using 8536.49 because it is a relay with coil,No,
+T12,230 V AC control relay,Relay; over 60 V up to 1000 V,8536.49,Voltage split at 60 V,Using 8536.41 because it is a small relay,No,
+T13,Disconnect switch 600 V industrial,Switch; not over 1000 V; not a breaker or relay,8536.50,Other switches,Using 8536.20 because it switches a circuit,No,
+T14,Industrial 480 V plug and socket,Plug and socket; not over 1000 V,8536.69,Plugs and sockets,Using 8536.50 because it opens and closes a circuit,No,
+T15,Industrial control panel 480 V,Board or console for electric control; not over 1000 V,8537.10,Voltage split at 1000 V,Using 8537.20 because panels sound heavy-duty,No,
+T16,Medium-voltage switchgear panel 15 kV,Board or console for electric control; over 1000 V,8537.20,Voltage split at 1000 V,Using 8537.10 because it is a control panel,No,
+T17,Bare switchboard bus bar parts for a panel,Parts for 8535 to 8537 (not bare boards or cabinets),8538.90,Parts heading,Using 8537.10 because it goes in a panel,Yes,Check whether the parts are bare boards (8538.10) or other parts (8538.90)
+T18,Solar panel module 400 W,Photovoltaic cells assembled into modules,8541.43,Specific heading for PV modules,Using 8504 (power conversion) or 8501,No,
+T19,Lithium-ion battery module 48 V for an energy storage system,Lithium-ion accumulator,8507.60,Specific heading for Li-ion batteries,Using 8506 (primary cells),Yes,
+T20,Cable assembly with plugs fitted at both ends,Insulated conductor; not over 1000 V; connectors fitted,8544.42,Fitted connectors,Using 8544.49 (bulk cable),No,
+T21,Bulk 12 AWG building wire on a reel,Insulated conductor; not over 1000 V; no connectors,8544.49,No connectors fitted,Using 8544.42 because it is cable,No,
+T22,Six-axis industrial robot arm for welding,Industrial robot not elsewhere specified,8515 or 8479.50,Section XVI Note 4: with welding tooling it is a welding machine (8515); without tooling it is a general robot (8479.50),"Always using 8479.50 because it is a robot, or always 8515 because it welds",Yes,Depends on what is imported; CBP rulings go both ways
+T23,Pressure transmitter for a process line,Instrument for measuring pressure,9026.20,Measuring instruments in chapter 90,Using 8481 (valves) because it is in a pipe,No,
+T24,Magnetic flow meter on a process water line,Instrument for measuring flow of liquids,9026.10,Measuring instruments in chapter 90,Using 8481 (valves) or 9028.20 (supply meters for billing),No,
+T25,Single-phase energy meter for a building,Electricity supply meter that records kWh used,9028.30,Electricity supply or production meters,Using 9030.33 because it measures electrical power,No,
+T26,PID temperature controller that drives a heater automatically,Automatic regulating or controlling instrument,9032.89,Controlling instruments heading,Using 9032.10 (thermostats) without checking the function,Yes,Check rulings: some electronic temperature controllers go to 9032.10 (thermostats)
