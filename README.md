@@ -2,6 +2,8 @@
 
 **Sample data, learning project.** The shipments, duty rates and customs events are fictional. The HS code study list uses real HS 2022 codes; check any code at [hts.usitc.gov](https://hts.usitc.gov) before using it for real work.
 
+![Delay days by cause](reports/delay_days_by_cause.png)
+
 ## The question
 Which import shipments are stuck at the border or likely to get stuck, why, and what should be fixed first? And how can an HS code check be tested before anyone relies on it?
 
@@ -25,6 +27,8 @@ Which import shipments are stuck at the border or likely to get stuck, why, and 
 
 Full results: [`reports/summary.md`](reports/summary.md).
 
+![Shipments by stage](reports/shipments_by_stage.png)
+
 ## Classification traps the test set checks
 - **Power and voltage cutoffs:** motors at 75 kW, transformers at 650 and 10,000 kVA, relays at 60 V, switchgear at 1,000 V and 72.5 kV
 - **Connectors:** cable with connectors fitted (8544.42) versus bulk cable (8544.49)
@@ -38,6 +42,7 @@ Some cases have a `verify_note` because the answer depends on details or on ruli
 pip install -r requirements.txt
 python src/control_tower.py
 python src/score_agent.py my_agent_answers.csv   # columns: case_id, answered_code, escalated
+python src/make_charts.py   # redraws the charts
 pytest
 ```
 
